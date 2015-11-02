@@ -29,7 +29,7 @@
 
 ### 用户登录
 
-    POST /api/oauth/access-token
+    POST /api/oauth/access_token
 
 ### 请求参数
 
@@ -56,7 +56,7 @@
 
 ## 用户退出
 
-    DELETE /api/oauth/invalidate-token
+    DELETE /api/oauth/invalidate_token
 
 ### 请求参数
 
