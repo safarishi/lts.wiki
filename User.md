@@ -81,12 +81,11 @@
 ### 返回结果
 
     {
-        "id": 4,
-        "name": "safari shi",
-        "avatar_url": "4/4.png",
-        "email": "sshsfl@yeah.net",
-        "gender": "女",
-        "company": ""
+        "_id": {
+            "$id": "5632ff6d408d3b2018000029"
+        },
+        "avatar_url": "/uploads/images/avatar/default.png",
+        "email": "a@a.com"
     }
 
 ## 我的评论
