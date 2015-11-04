@@ -19,12 +19,14 @@
 ### 返回结果
 
     {
-        "id": 4,
-        "name": "safari shi",
-        "avatar_url": "4/4.png",
-        "email": "sshsfl@yeah.net",
-        "gender": "女",
-        "company": ""
+        "_id": {
+            "$id": "5639ae8a408d3b280c000032"
+        },
+        "password": "$2y$10$Uho5N0IY7rTwmQFeNI6AV..7tj0hBBbQFi51xTw4sVEI3bUth7QU.",
+        "avatar_url": "用户头像",
+        "email": "邮箱",
+        "created_at": "2015-11-04 15:06:50",
+        "updated_at": "2015-11-04 15:06:50"
     }
 
 ### 用户登录
@@ -48,10 +50,9 @@
 ### 返回结果
 
     {
-        "access_token": "iaCRb0Y3fu7pK8WOStopNNR1AvQVJSyNeoAK7cs6",
+        "access_token": "Fg54Vv7yMaKcA6NmU6PY2NS1RV8ucTPcjaLDyhfa",
         "token_type": "Bearer",
-        "expires_in": 7200,
-        "refresh_token": "npQzTIT2KZHWxsCQFB5EUtpsOl6WMm3ygpqkRxrg"
+        "expires_in": 3600
     }
 
 ## 用户退出
@@ -82,10 +83,13 @@
 
     {
         "_id": {
-            "$id": "5632ff6d408d3b2018000029"
+            "$id": "5639ae8a408d3b280c000032"
         },
-        "avatar_url": "/uploads/images/avatar/default.png",
-        "email": "a@a.com"
+        "password": "$2y$10$Uho5N0IY7rTwmQFeNI6AV..7tj0hBBbQFi51xTw4sVEI3bUth7QU.",
+        "avatar_url": "用户头像",
+        "email": "邮箱",
+        "created_at": "2015-11-04 15:06:50",
+        "updated_at": "2015-11-04 15:06:50"
     }
 
 ## 我的评论
@@ -105,42 +109,48 @@
 
 ### 返回结果
 
+|部分参数|说明|
+|:----|:----|
+| favours | 评论被点赞次数 |
+| is_favoured | 评论是否被点赞标志位 |
+
     [
         {
-            "id": 27,
+            "_id": {
+              "$id": "5639aa7c408d3b280c000031"
+            },
             "created_at": "2015-08-25 14:25:05",
             "favours": 3,
             "is_favoured": false,
-            "content": "赞同本文的观点",
+            "content": "评论内容",
             "article": {
                 "id": 2,
-                "thumbnail_url": "../web/mycompass/images/TMP/TMP2.png",
-                "title": "国际干散货运输市场2016年展望",
-                "origin": "国际航运研究中心2",
-                "author": "韩军b",
+                "thumbnail_url": "文章缩略图地址",
+                "title": "文章标题",
+                "origin": "文章来源",
+                "author": "文章作者",
                 "created_at": "2015-08-11 13:22:49"
             },
             "replies": [
                 {
                     "id": 33,
                     "created_at": "2015-08-31 13:24:27",
-                    "content": "aaaaa哎",
+                    "content": "评论回复内容",
                     "user": {
-                        "id": 4,
-                        "name": "safari shi",
-                        "avatar_url": "4/4.png",
-                        "email": "sshsfl@yeah.net",
-                        "gender": "女",
-                        "company": ""
+                        "_id": {
+                          "$id": "5638aa8a408d3bb02f00002c"
+                        },
+                        "avatar_url": "用户头像地址",
+                        "display_name": "用户昵称"
                     }
                 },
                 {
                     "id": 34,
                     "created_at": "2015-08-31 13:24:27",
-                    "content": "aaaaa哎",
+                    "content": "评论回复内容",
                     "user": {
-                        "name": "safari shi",
-                        "avatar_url": "4/4.png"
+                        "avatar_url": "用户头像地址",
+                        "display_name": "用户昵称"
                     }
                 }
             ]
@@ -150,36 +160,35 @@
             "created_at": "2015-08-25 14:25:05",
             "favours": 3,
             "is_favoured": false,
-            "content": "赞同本文的观点",
+            "content": "评论内容",
             "article": {
                 "id": 2,
-                "thumbnail_url": "../web/mycompass/images/TMP/TMP2.png",
-                "title": "国际干散货运输市场2016年展望",
-                "origin": "国际航运研究中心2",
-                "author": "韩军b",
+                "thumbnail_url": "文章缩略图地址",
+                "title": "文章标题",
+                "origin": "文章来源",
+                "author": "文章作者",
                 "created_at": "2015-08-11 13:22:49"
             },
             "replies": [
                 {
                     "id": 33,
                     "created_at": "2015-08-31 13:24:27",
-                    "content": "aaaaa哎",
+                    "content": "评论回复内容",
                     "user": {
-                        "id": 4,
-                        "name": "safari shi",
-                        "avatar_url": "4/4.png",
-                        "email": "sshsfl@yeah.net",
-                        "gender": "女",
-                        "company": ""
+                        "_id": {
+                          "$id": "5638aa8a408d3bb02f00002c"
+                        },
+                        "avatar_url": "用户头像地址",
+                        "display_name": "用户昵称"
                     }
                 },
                 {
                     "id": 34,
                     "created_at": "2015-08-31 13:24:27",
-                    "content": "aaaaa哎",
+                    "content": "评论回复内容",
                     "user": {
-                        "name": "safari shi",
-                        "avatar_url": "4/4.png"
+                        "avatar_url": "用户头像地址",
+                        "display_name": "用户昵称"
                     }
                 }
             ]
@@ -206,26 +215,26 @@
     [
         {
             "id": 2,
-            "thumbnail_url": "../web/mycompass/images/TMP/TMP2.png",
-            "title": "国际干散货运输市场2016年展望",
-            "origin": "国际航运研究中心",
-            "author": "韩军",
+            "thumbnail_url": "文章缩略图地址",
+            "title": "文章标题",
+            "origin": "文章来源",
+            "author": "文章作者",
             "created_at": "2015-08-11 13:22:49"
         },
         {
             "id": 2,
-            "thumbnail_url": "../web/mycompass/images/TMP/TMP2.png",
-            "title": "国际干散货运输市场2016年展望",
-            "origin": "国际航运研究中心",
-            "author": "韩军",
+            "thumbnail_url": "文章缩略图地址",
+            "title": "文章标题",
+            "origin": "文章来源",
+            "author": "文章作者",
             "created_at": "2015-08-11 13:22:49"
         },
         {
             "id": 2,
-            "thumbnail_url": "../web/mycompass/images/TMP/TMP2.png",
-            "title": "国际干散货运输市场2016年展望",
-            "origin": "国际航运研究中心",
-            "author": "韩军",
+            "thumbnail_url": "文章缩略图地址",
+            "title": "文章标题",
+            "origin": "文章来源",
+            "author": "文章作者",
             "created_at": "2015-08-11 13:22:49"
         }
     ]
@@ -349,12 +358,14 @@
 ### 返回结果
 
     {
-        "id": 2,
-        "name": "safarishi",
-        "avatar_url": "avatar url",
-        "email": "safarishi@rootant.com",
-        "gender": "男",
-        "company": "pt",
-        "created_at": "2015-08-21 14:57:58",
-        "updated_at": "2015-08-21 14:58:05"
+        "_id": {
+            "$id": "5639ae8a408d3b280c000032"
+        },
+        "password": "$2y$10$Uho5N0IY7rTwmQFeNI6AV..7tj0hBBbQFi51xTw4sVEI3bUth7QU.",
+        "avatar_url": "头像地址",
+        "display_name": "用户昵称",
+        "email": "邮箱",
+        "company": "单位",
+        "created_at": "2015-11-04 15:06:50",
+        "updated_at": "2015-11-04 15:06:50"
     }
